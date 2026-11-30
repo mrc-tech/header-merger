@@ -64,6 +64,7 @@ std::string deleteMultipleSpace(std::string str)
 
 std::string deleteInitialSpace(std::string str)
 {
+	if(str.empty()) return str; // torna la stringa nulla
 	if(str[0]==' '){
 		//il primo elemento è uno spazio e non lo considera
 		str.erase(0,1); //elimina 1 carattere partendo dall'indice 0
