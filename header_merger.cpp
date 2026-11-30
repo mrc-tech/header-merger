@@ -23,9 +23,9 @@ using namespace std;
 
 void print_usage() {
     cout << "Header Merger " << HEADER_MERGER_VERSION;
-	cout << " - (c) 2021-2026 Marchi Technology" << endl << endl;
+	cout << " - (c) 2021-2026 Marchi Technology" << endl;
 	cout << "   Merges multiple header files into a single one" << endl << endl;
-	cout << "Usage: header_merger (input_fileName) [-o <output_fileName>]" << endl << endl;
+	cout << "Usage: header_merger (input_fileName) [-o <output_fileName>]" << endl;
 	cout << "   if no output_fileName is provided default file name is the one with" << endl;
 	cout << "   \"_merged\" at the end" << endl;
 }
